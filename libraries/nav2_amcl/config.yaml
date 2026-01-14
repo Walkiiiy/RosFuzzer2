@@ -1,0 +1,4 @@
+project_name: nav2_amcl
+static_lib_name: libnav2_amcl.a
+dyn_lib_name: libnav2_amcl.so
+desc: ROS 2 Navigation2 AMCL localization module.
